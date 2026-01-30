@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">VaultDocs</string>
+    <string name="import_doc">Importar documento (SAF)</string>
+    <string name="take_photo">Tomar foto (MediaStore)</string>
+    <string name="export_last">Exportar último a carpeta (DocumentFile)</string>
+    <string name="delete_all">Borrar todo (interno)</string>
+</resources>

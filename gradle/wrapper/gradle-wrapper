@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+echo "gradle-wrapper.jar missing. Use your local Gradle in IntelliJ, or regenerate wrapper with: gradle wrapper"
+exit 1
